@@ -1,10 +1,5 @@
 
-Fix:
-3. In the notebook Setup cell, install requirements with
-   `sys.executable -m pip install ...` (the kernel python is /usr/bin/python3 while
-   plain `pip`/`python` point at /usr/local/bin).
-4. In the import-error handler, print the original exception (repr) instead of a
-   generic message.
+
 5. Regression test: with the repo root first on sys.path, importing the API
    loader in src/kaggle_state resolves to the pip `kaggle` package (use a fake
    package in a temp dir), not a local folder.
