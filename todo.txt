@@ -4,9 +4,6 @@ with the repo root or cwd on sys.path this resolves to repo/kaggle (it has an
 __init__.py) -> ImportError -> misleading "[pull] error: the `kaggle` package is
 required". Reproduced on Kaggle with kaggle 1.8.4 installed and authenticating fine.
 Fix:
-
-2. requirements-colab.txt: pin `kaggle>=1.7,<2` (1.8.4 verified working; 2.x
-   untested).
 3. In the notebook Setup cell, install requirements with
    `sys.executable -m pip install ...` (the kernel python is /usr/bin/python3 while
    plain `pip`/`python` point at /usr/local/bin).
