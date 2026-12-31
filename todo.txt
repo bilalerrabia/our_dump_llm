@@ -4,11 +4,7 @@ with the repo root or cwd on sys.path this resolves to repo/kaggle (it has an
 __init__.py) -> ImportError -> misleading "[pull] error: the `kaggle` package is
 required". Reproduced on Kaggle with kaggle 1.8.4 installed and authenticating fine.
 Fix:
-1. Rename the directory `kaggle/` to `kaggle_tools/` and update every
-   reference: imports (e.g. kaggle.monitor), script paths used by
-   kaggle_tools/run.ipynb and the notebook cells, run_pair/push/pull/upload
-   references, docs, AGENT.md, tests/test_stage8.py, any Makefile/pyproject
-   entries.
+
 2. requirements-colab.txt: pin `kaggle>=1.7,<2` (1.8.4 verified working; 2.x
    untested).
 3. In the notebook Setup cell, install requirements with
