@@ -3,4 +3,4 @@
 5. Regression test: with the repo root first on sys.path, importing the API
    loader in src/kaggle_state resolves to the pip `kaggle` package (use a fake
    package in a temp dir), not a local folder.
-6. Golden tests unchanged. Report STAGE8B_REPORT.md, push to main.
+
