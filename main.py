@@ -1,9 +1,3 @@
-"""Entry point: tokenize data, build batches, and run the embedding layer.
-
-The pipeline is intentionally split into small functions so each step
-(read data -> tokenizer -> dataset -> embeddings) can be run/tested alone.
-"""
-
 import os
 import sys
 import random
