@@ -14,7 +14,6 @@ from src.embedding import (
     sinusoidal_positional_encoding,
 )
 
-# --- Pipeline configuration -------------------------------------------------
 DATA_DIR = "data"  # corpus directory (txt, md, pdf, docx, epub are read)
 VOCAB_CACHE_FILE = "tokenizer_vocab.json"  # cache file path
 MERGE_RATIO = 10  # num_merges = len(data) // MERGE_RATIO (10% of the text)
@@ -26,7 +25,6 @@ RANDOM_SEED = 123
 
 
 def find_data_files(path: str) -> list[str]:
-    """Return the supported documents to read, sorted so the corpus is reproducible."""
     return find_corpus_files(path)
 
 
