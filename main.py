@@ -29,12 +29,6 @@ def find_data_files(path: str) -> list[str]:
 
 
 def read_data(path: str) -> str:
-    """Read and concatenate the training text from a file or a directory.
-
-    Files are joined with a blank line so the tokenizer never merges tokens
-    across document boundaries. Exits gracefully (empty string) when nothing
-    can be read.
-    """
     try:
         return load_corpus(path)
     except SystemExit as exc:
