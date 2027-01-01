@@ -2,7 +2,6 @@ import os
 import sys
 import random
 
-# Add the src directory to the system path so we can import our modules
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), 'src'))
 
 from src.corpus import find_corpus_files, load_corpus
