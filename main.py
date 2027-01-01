@@ -111,6 +111,7 @@ def main():
     )
     print("Final input embeddings shape:", get_shape(final_embeddings))
 
+# we have to delete this main
 
 if __name__ == "__main__":
     main()
