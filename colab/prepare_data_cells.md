@@ -4,23 +4,6 @@ These cells train the 8192-total-vocab byte-level BPE tokenizer (8191 BPE tokens
 
 Expected disk use: 1.3B uint16 tokens = 2.6 GB train + ~20 MB val; 2.6B = ~5.2 GB + ~20 MB. Local Colab disk has ~78 GB free.
 
-## Cell 0 — config, Drive mount, directories (Python)
-
-```python
-from google.colab import drive
-drive.mount('/content/drive')
-import pathlib
-
-DRIVE_ROOT = pathlib.Path('/content/drive/MyDrive/our_llm')
-REPO_DIR = pathlib.Path('/content/repo')
-REPO_URL = 'https://github.com/bilalerrabia/our_dump_llm-WhenYourMotherMakeLlmInHouse.git'  # change if needed
-BRANCH = 'stage2'
-
-(DRIVE_ROOT / 'tokenizer').mkdir(parents=True, exist_ok=True)
-(DRIVE_ROOT / 'data').mkdir(parents=True, exist_ok=True)
-print(DRIVE_ROOT)
-```
-
 ## Cell 1 — get the repo and install CPU-compatible extras (bash)
 
 `requirements-colab.txt` deliberately does **not** reinstall torch; it pins `tokenizers<1.0` because the 1.x pre-release rework has no `trainers`/`ByteLevel`.
