@@ -12,10 +12,7 @@ python-docx>=1.1
 ebooklib>=0.18
 lxml>=5.0
 datasets>=2.18
-# tokenizers 1.x is a pre-release rework without trainers/ByteLevel; stay on 0.x.
 tokenizers>=0.19,<1.0
 matplotlib>=3.8
 pyarrow>=15
-# Kaggle API for kaggle_tools/push_state.py, pull_state.py and upload_data.py
-# (small pure-Python package; never pulls torch). 1.8.4 verified; 2.x untested.
 kaggle>=1.7,<2
