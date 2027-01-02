@@ -37,8 +37,6 @@ Dataset names are `HuggingFaceFW/fineweb-edu`, config `sample-10BT`, split `trai
 
 ## Cell 2 — train the tokenizer on 300 MB of FineWeb-Edu (CPU; run once)
 
-Streams the dataset (no full download), trains byte-level BPE with total vocab **exactly 8192** including EOS id **8191**, writes `tokenizer.json` atomically, and prints its sha256. Record the sha256; the manifest stores it. If the cell disconnects before finishing, just rerun it (the output is written atomically).
-
 ```bash
 %%bash
 set -euo pipefail
