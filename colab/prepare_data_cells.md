@@ -20,15 +20,6 @@ if [ ! -d "$REPO_DIR/.git" ]; then
 fi
 cd "$REPO_DIR"
 git fetch origin "$BRANCH" || true
-git checkout "$BRANCH" || true
-pip install -q -r requirements-colab.txt
-
-python - <<'PY'
-import sys, numpy, torch, tokenizers, datasets
-print("python", sys.version.split()[0])
-print("numpy", numpy.__version__)
-print("torch", torch.__version__, "cuda_available", torch.cuda.is_available())
-print("tokenizers", tokenizers.__version__)
 print("datasets", datasets.__version__)
 PY
 ```
