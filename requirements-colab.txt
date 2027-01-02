@@ -1,8 +1,3 @@
-# Extra dependencies for Google Colab (installed with pip; no uv required).
-# Target runtime: Colab's preinstalled Python (expected 3.11; unverified) and
-# CUDA PyTorch >= 2.4 (unverified). Do NOT reinstall torch unless it is missing,
-# because Colab's CUDA build already matches the T4 runtime; uncomment only if needed.
-# torch>=2.4
 numpy>=1.26
 regex>=2024.0
 tqdm>=4.66
